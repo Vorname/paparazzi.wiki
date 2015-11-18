@@ -1,0 +1,1 @@
+Lösungsstratgie für Akkuspannungskompensation
